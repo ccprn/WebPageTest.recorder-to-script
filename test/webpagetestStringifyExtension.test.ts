@@ -1,7 +1,7 @@
 import assert from "assert";
 import { stringify, stringifyStep } from "@puppeteer/replay";
 import { WPTChromeExtension } from "../src/wptrecorder.js";
-import { Interface, it } from "mocha";
+import { it } from "mocha";
 
 describe("WebpagetestStringifyExtension", function () {
   it("should correctly exports setViewport step", async () => {
